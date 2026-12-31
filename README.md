@@ -4,6 +4,12 @@
 
 A standalone single-file HTML web application that combines a smooth zoom-and-pan viewer for local SVG / HTML files with a smart multi-file HTML merger.
 
+<!-- readme-demo:demo:start -->
+
+![Opening an SVG diagram, zooming in, dragging to pan and resetting the view](docs/images/demo.gif)
+
+<!-- readme-demo:demo:end -->
+
 ---
 
 ## 1. Features

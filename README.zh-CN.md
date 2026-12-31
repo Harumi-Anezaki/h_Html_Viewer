@@ -4,6 +4,12 @@
 
 一款单文件独立的 HTML Web 应用，集成了本地 SVG / HTML 文件的流畅缩放与平移查看器，以及将多个 HTML 文件智能合并为单个文件的功能。
 
+<!-- readme-demo:demo:start -->
+
+![打开 SVG 图，放大、拖动平移后复位](docs/images/demo.gif)
+
+<!-- readme-demo:demo:end -->
+
 ---
 
 ## 1. 主要功能

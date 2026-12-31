@@ -4,6 +4,12 @@
 
 ローカルの SVG / HTML ファイルを拡大・縮小・パン操作で快適に閲覧できるビューアと、複数の HTML ファイルをスマートに1ファイルへ結合する機能を統合した単一 HTML Web アプリです。
 
+<!-- readme-demo:demo:start -->
+
+![SVG の図を開き、拡大してドラッグで移動し、元の表示に戻す操作](docs/images/demo.gif)
+
+<!-- readme-demo:demo:end -->
+
 ---
 
 ## 1. 主な機能

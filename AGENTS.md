@@ -17,6 +17,8 @@
 - `docs/SPEC.md`：実装済み機能・画面・入出力仕様の正本
 - `docs/DECISIONS.md`：設計判断・Non-Goals（意図的に実装しない機能）・技術的負債バックログ
 - `docs/VERIFY.md`：変更後の動作確認・スモークテスト手順
+- `docs/demo/`：README のデモ GIF を録画する操作手順（`demo.py`）
+- `docs/images/`：README に載せるデモ GIF
 - `README.md` / `README.ja.md` / `README.zh-CN.md`：英・日・中の3言語同期 README
 
 ### 3. 絶対禁止事項・最重要制約
